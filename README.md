@@ -46,17 +46,6 @@ Tengo varios **repos y proyectos públicos** en GitHub — bots, scripts, automa
 
 ---
 
-## 📊 Mi perfil en números
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thiagobrucezzi&show_icons=true&theme=radical&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thiagobrucezzi&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
 ## 📫 Conectemos
 
 <div align="center">
