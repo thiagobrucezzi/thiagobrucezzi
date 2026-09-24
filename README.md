@@ -4,7 +4,7 @@
 
 ![Argentina](https://img.shields.io/badge/🇦🇷_Pergamino,_Buenos_Aires-Argentina-75AADB?style=flat-square)
 ![DevOps](https://img.shields.io/badge/DevOps-Engineer-239120?style=flat-square&logo=kubernetes&logoColor=white)
-![Age](https://img.shields.io/badge/25_años-2000-333?style=flat-square)
+![Age](https://img.shields.io/badge/26_años-2000-333?style=flat-square)
 
 </div>
 
