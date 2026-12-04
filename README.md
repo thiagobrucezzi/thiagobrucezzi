@@ -2,7 +2,7 @@
 
 # Hey, I'm Thiago 👋
 
-**DevOps Engineer @ [belo](https://www.belo.app/)** · 🇦🇷 Pergamino, Buenos Aires
+**DevOps Engineer @ [belo](https://www.belo.app/)** · 🇦🇷 Pergamino, Buenos Aires · <!--AGE-->26<!--/AGE--> y/o
 
 <a href="https://thiagobrucezziia.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=3EF0A1&center=true&vCenter=true&width=560&lines=%24+terraform+apply+--auto-approve%3Dfalse;%24+kubectl+get+pods+-A;%24+argocd+app+sync+--prune;Platform+%26+Cloud+Engineer;infra+as+code+%3E+click-ops" alt="Typing SVG" />
@@ -53,7 +53,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiagobrucezzi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=3EF0A1&icon_color=8B6BFF&text_color=E6EBFF" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=thiagobrucezzi&hide_border=true&background=0d1117&ring=8B6BFF&fire=FF5FA2&currStreakLabel=3EF0A1&sideLabels=E6EBFF&dates=8B95B8&currStreakNum=E6EBFF&sideNums=E6EBFF" alt="GitHub streak" />
 
 </div>
