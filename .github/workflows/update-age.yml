@@ -1,0 +1,41 @@
+name: update-age
+
+# Keeps the age in README.md up to date: <!--AGE-->NN<!--/AGE-->
+# Runs daily but only commits when the number actually changes (once a year, on May 6).
+on:
+  schedule:
+    - cron: "15 3 * * *" # 00:15 Argentina time (UTC-3)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-age
+  cancel-in-progress: true
+
+jobs:
+  age:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Compute age and update README
+        env:
+          BIRTHDATE: "2000-05-06"
+          TZ: America/Argentina/Buenos_Aires
+        run: |
+          by=${BIRTHDATE:0:4}; bmd=${BIRTHDATE:5:2}${BIRTHDATE:8:2}
+          ny=$(date +%Y); nmd=$(date +%m%d)
+          age=$(( ny - by ))
+          if [ "$nmd" -lt "$bmd" ]; then age=$(( age - 1 )); fi
+          echo "age=$age"
+          sed -i -E "s#<!--AGE-->[0-9]+<!--/AGE-->#<!--AGE-->${age}<!--/AGE-->#" README.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update age 🎂"
+          git push
