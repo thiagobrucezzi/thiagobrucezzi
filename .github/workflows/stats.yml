@@ -1,0 +1,39 @@
+name: stats
+
+# Regenerates assets/stats.svg from the GitHub API (no third-party stats service).
+# Commits only when the numbers change.
+on:
+  schedule:
+    - cron: "30 4 * * *" # 01:30 Argentina time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Generate stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/stats.mjs "${{ github.repository_owner }}"
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets/stats.svg; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git commit -m "chore: refresh stats card 📈"
+          git push

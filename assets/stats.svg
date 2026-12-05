@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats for thiagobrucezzi">
+<defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8B6BFF"/><stop offset="1" stop-color="#3EF0A1"/></linearGradient></defs>
+<style>
+  .t{font:600 15px 'Segoe UI',Ubuntu,sans-serif;fill:#3EF0A1}
+  .k{font:400 12.5px 'Segoe UI',Ubuntu,sans-serif;fill:#8B95B8}
+  .v{font:700 13px 'Segoe UI',Ubuntu,sans-serif;fill:#E6EBFF}
+  .lbl{font:400 9px 'Segoe UI',Ubuntu,sans-serif;fill:#56607F}
+  .sub{font:400 10px 'Segoe UI',Ubuntu,sans-serif;fill:#56607F}
+  .bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .7s cubic-bezier(.2,.8,.2,1) forwards}
+  .row{opacity:0;animation:fade .5s ease forwards}
+  @keyframes grow{to{transform:scaleY(1)}}
+  @keyframes fade{to{opacity:1}}
+</style>
+<rect width="495" height="195" rx="10" fill="#0d1117"/>
+<text class="t" x="25" y="30">$ git log --stats</text>
+<g class="row" style="animation-delay:0.1s"><text class="k" x="25" y="62">Total contributions</text><text class="v" x="225" y="62" text-anchor="end">5,678</text></g>
+<g class="row" style="animation-delay:0.2s"><text class="k" x="25" y="88">Last 12 months</text><text class="v" x="225" y="88" text-anchor="end">5,652</text></g>
+<g class="row" style="animation-delay:0.3s"><text class="k" x="25" y="114">Active days (12m)</text><text class="v" x="225" y="114" text-anchor="end">221</text></g>
+<g class="row" style="animation-delay:0.4s"><text class="k" x="25" y="140">Best day</text><text class="v" x="225" y="140" text-anchor="end">241 · 2026-06-03</text></g>
+<g class="row" style="animation-delay:0.5s"><text class="k" x="25" y="166">On GitHub since</text><text class="v" x="225" y="166" text-anchor="end">2021</text></g>
+<text class="sub" x="250" y="30">contributions / month</text>
+<rect class="bar" style="animation-delay:0.00s" x="250.0" y="147" width="15.1" height="3" rx="2" fill="url(#g)"><title>2026-01: 42</title></rect><text class="lbl" x="257.5" y="164" text-anchor="middle">J</text><rect class="bar" style="animation-delay:0.06s" x="269.1" y="148" width="15.1" height="2" rx="2" fill="url(#g)"><title>2026-02: 16</title></rect><text class="lbl" x="276.6" y="164" text-anchor="middle">F</text><rect class="bar" style="animation-delay:0.12s" x="288.2" y="133" width="15.1" height="17" rx="2" fill="url(#g)"><title>2026-03: 237</title></rect><text class="lbl" x="295.7" y="164" text-anchor="middle">M</text><rect class="bar" style="animation-delay:0.18s" x="307.3" y="119" width="15.1" height="31" rx="2" fill="url(#g)"><title>2026-04: 415</title></rect><text class="lbl" x="314.8" y="164" text-anchor="middle">A</text><rect class="bar" style="animation-delay:0.24s" x="326.3" y="130" width="15.1" height="20" rx="2" fill="url(#g)"><title>2026-05: 278</title></rect><text class="lbl" x="333.9" y="164" text-anchor="middle">M</text><rect class="bar" style="animation-delay:0.30s" x="345.4" y="83" width="15.1" height="67" rx="2" fill="url(#g)"><title>2026-06: 907</title></rect><text class="lbl" x="353.0" y="164" text-anchor="middle">J</text><rect class="bar" style="animation-delay:0.36s" x="364.5" y="40" width="15.1" height="110" rx="2" fill="url(#g)"><title>2026-07: 1492</title></rect><text class="lbl" x="372.0" y="164" text-anchor="middle">J</text><rect class="bar" style="animation-delay:0.42s" x="383.6" y="106" width="15.1" height="44" rx="2" fill="url(#g)"><title>2026-08: 592</title></rect><text class="lbl" x="391.1" y="164" text-anchor="middle">A</text><rect class="bar" style="animation-delay:0.48s" x="402.7" y="118" width="15.1" height="32" rx="2" fill="url(#g)"><title>2026-09: 435</title></rect><text class="lbl" x="410.2" y="164" text-anchor="middle">S</text><rect class="bar" style="animation-delay:0.54s" x="421.8" y="118" width="15.1" height="32" rx="2" fill="url(#g)"><title>2026-10: 436</title></rect><text class="lbl" x="429.3" y="164" text-anchor="middle">O</text><rect class="bar" style="animation-delay:0.60s" x="440.8" y="98" width="15.1" height="52" rx="2" fill="url(#g)"><title>2026-11: 706</title></rect><text class="lbl" x="448.4" y="164" text-anchor="middle">N</text><rect class="bar" style="animation-delay:0.66s" x="459.9" y="143" width="15.1" height="7" rx="2" fill="url(#g)"><title>2026-12: 96</title></rect><text class="lbl" x="467.5" y="164" text-anchor="middle">D</text>
+</svg>
