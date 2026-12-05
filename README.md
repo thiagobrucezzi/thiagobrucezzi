@@ -53,6 +53,7 @@
 
 <div align="center">
 
+<img height="165" src="./assets/stats.svg" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=thiagobrucezzi&hide_border=true&background=0d1117&ring=8B6BFF&fire=FF5FA2&currStreakLabel=3EF0A1&sideLabels=E6EBFF&dates=8B95B8&currStreakNum=E6EBFF&sideNums=E6EBFF" alt="GitHub streak" />
 
 </div>
